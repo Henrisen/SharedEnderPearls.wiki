@@ -1,3 +1,3 @@
 ## Created By:
-- HMegaCrafter
-- TheHSI
+- [HMegaCrafter](https://youtube.com/@HMegaCrafter)
+- [TheHSI](https://youtube.com/@HStoreInteractive)
