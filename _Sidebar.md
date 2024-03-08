@@ -1,3 +1,5 @@
-
-https://github.com/Henrisen/SharedEnderPearls/assets/56893232/1a9d2c1c-a5ff-4eb5-9e66-a496a178824d
-
+## Download At:
+* SpigotMC: https://www.spigotmc.org/resources/shared-ender-pearls.115325/
+* Modrinth: https://modrinth.com/plugin/shared-ender-pearls
+* CurseForge: https://legacy.curseforge.com/minecraft/bukkit-plugins/shared-ender-pearls
+* GitHub: https://github.com/Henrisen/SharedEnderPearls/releases/latest
