@@ -5,3 +5,4 @@
 * Bukkit: https://dev.bukkit.org/projects/sep
 * CurseForge: https://www.curseforge.com/minecraft/bukkit-plugins/sep
 * GitHub: https://github.com/Henrisen/SharedEnderPearls/releases/latest
+* BuildByBit: https://builtbybit.com/resources/shared-ender-pearls.41334/
